@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Warehouse &amp; Fulfillment — MANNA EVERMORE LLC</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .wh-page{padding:72px 0;background:#f5f7fb}
+    .wh-card{background:#fff;border-radius:20px;box-shadow:0 4px 30px rgba(13,35,64,.08);max-width:780px;margin:0 auto 32px;overflow:hidden}
+    .wh-card-head{background:linear-gradient(135deg,#0d2340,#163562);padding:32px 44px;display:flex;align-items:center;gap:20px}
+    .wh-icon{font-size:40px;background:rgba(184,132,28,.18);border-radius:14px;width:70px;height:70px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+    .wh-card-head h2{color:#fff;font-size:22px;margin:0 0 5px;font-family:'Cormorant Garamond',serif}
+    .wh-card-head p{color:rgba(255,255,255,.6);margin:0;font-size:13px}
+    .wh-body{padding:44px}
+    .wh-row{display:flex;gap:16px;align-items:flex-start;padding:18px 0;border-bottom:1px solid #eef1f6}
+    .wh-row:last-child{border:none;padding-bottom:0}
+    .wh-row-icon{font-size:24px;flex-shrink:0;margin-top:2px}
+    .wh-row-label{font-size:11.5px;font-weight:800;color:#b8841c;text-transform:uppercase;letter-spacing:.07em;margin-bottom:5px}
+    .wh-row-val{font-size:15px;color:#333;line-height:1.7;font-weight:500}
+    .wh-row-val span{color:#555;font-weight:400;font-size:14px}
+    .wh-process{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:0}
+    .wh-step{text-align:center;padding:32px 20px;position:relative}
+    .wh-step:not(:last-child)::after{content:'→';position:absolute;right:-10px;top:50%;transform:translateY(-60%);font-size:22px;color:#b8841c;font-weight:700}
+    .wh-step-num{width:52px;height:52px;border-radius:50%;background:#0d2340;color:#b8841c;font-size:20px;font-weight:800;display:flex;align-items:center;justify-content:center;margin:0 auto 14px}
+    .wh-step h4{font-size:14px;font-weight:800;color:#0d2340;margin:0 0 7px}
+    .wh-step p{font-size:12.5px;color:#777;line-height:1.6;margin:0}
+    .wh-note{background:#fdf4e3;border:1px solid rgba(184,132,28,.3);border-radius:14px;padding:20px 24px;max-width:780px;margin:0 auto;display:flex;gap:14px;align-items:flex-start;font-size:14.5px;color:#555;line-height:1.75}
+    @media(max-width:700px){.wh-process{grid-template-columns:1fr 1fr}.wh-step:nth-child(2)::after{display:none}.wh-step:not(:last-child)::after{display:none}}
+  </style>
+</head>
+<body>
+
+<div class="announce">🚚 Free shipping on orders over $200 &nbsp;·&nbsp; Use code <strong>MANNA10</strong> for 10% off your first order</div>
+
+<header class="site-header"><div class="container"><div class="header-inner">
+  <a href="index.html" class="logo"><div class="logo-mark">🏪</div><div><div class="logo-name">MANNA EVERMORE LLC</div><div class="logo-sub">Premium Supplies</div></div></a>
+  <div class="search-box"><input type="text" placeholder="Search products…"><button class="search-submit">Search</button></div>
+  <div class="hdr-actions">
+    <button class="hdr-icon" onclick="window.location.href='wishlist.html'" title="Wishlist">🤍<span class="hdr-badge wish-count">0</span></button>
+    <button class="hdr-icon open-cart" title="Cart">🛒<span class="hdr-badge cart-count">0</span></button>
+  </div>
+</div></div></header>
+
+<nav class="site-nav"><div class="container"><div class="nav-inner">
+  <button class="nav-toggle">☰</button>
+  <ul class="nav-list">
+    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+    <li class="nav-item">
+      <a href="#" class="nav-link">Products <span class="nav-arr">▼</span></a>
+      <div class="nav-drop">
+        <a href="food-service.html" class="dd-item"><div class="dd-icon">🍽️</div><div><div class="dd-label">Food Service</div><div class="dd-desc">Disposables, tools &amp; supplies</div></div></a>
+        <a href="school-supplies.html" class="dd-item"><div class="dd-icon">📚</div><div><div class="dd-label">School Supplies</div><div class="dd-desc">Stationery, bags &amp; more</div></div></a>
+      </div>
+    </li>
+    <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+    <li class="nav-item"><a href="payment.html" class="nav-link">💳 Payment</a></li>
+  </ul>
+</div></div></nav>
+
+<div class="page-hero"><div class="container">
+  <div class="breadcrumb"><a href="index.html">Home</a><span>›</span><span style="color:#fff">Warehouse &amp; Fulfillment</span></div>
+  <h1>🏭 Warehouse &amp; Fulfillment</h1>
+  <p>How we store, process, and ship your orders from Doral, Florida.</p>
+</div></div>
+
+<section class="wh-page">
+  <div class="container">
+
+    <!-- Facility Info -->
+    <div class="wh-card">
+      <div class="wh-card-head">
+        <div class="wh-icon">🏭</div>
+        <div>
+          <h2>Our Fulfillment Facility</h2>
+          <p>All inventory is stocked and all orders are shipped from this location.</p>
+        </div>
+      </div>
+      <div class="wh-body">
+        <div class="wh-row">
+          <div class="wh-row-icon">📍</div>
+          <div>
+            <div class="wh-row-label">Warehouse Address</div>
+            <div class="wh-row-val">MANNA EVERMORE LLC<br>6651 Northwest 107th Court<br>Doral, Florida 33178<br>United States</div>
+          </div>
+        </div>
+        <div class="wh-row">
+          <div class="wh-row-icon">🗂️</div>
+          <div>
+            <div class="wh-row-label">Facility Type</div>
+            <div class="wh-row-val">Owner-operated fulfillment center <span>— inventory is stocked, picked, packed, and shipped directly by MANNA EVERMORE LLC staff</span></div>
+          </div>
+        </div>
+        <div class="wh-row">
+          <div class="wh-row-icon">📦</div>
+          <div>
+            <div class="wh-row-label">Product Categories Stocked</div>
+            <div class="wh-row-val">Food Service Disposables (tumblers, platters, plates, cutlery) &amp; School / Office Supplies (paper, planners, pens, binders, staplers)</div>
+          </div>
+        </div>
+        <div class="wh-row">
+          <div class="wh-row-icon">🕐</div>
+          <div>
+            <div class="wh-row-label">Operating Hours</div>
+            <div class="wh-row-val">Monday – Friday &nbsp;·&nbsp; 9:00 AM – 5:00 PM EST <span>(Orders received after hours are processed the next business day)</span></div>
+          </div>
+        </div>
+        <div class="wh-row">
+          <div class="wh-row-icon">🚚</div>
+          <div>
+            <div class="wh-row-label">Carrier Partners</div>
+            <div class="wh-row-val">UPS &nbsp;·&nbsp; FedEx &nbsp;·&nbsp; USPS <span>— carrier selected based on destination and order size</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Fulfillment Process -->
+    <div class="wh-card">
+      <div class="wh-card-head">
+        <div class="wh-icon">⚙️</div>
+        <div>
+          <h2>Our Fulfillment Process</h2>
+          <p>From order placement to your door — every step handled in-house.</p>
+        </div>
+      </div>
+      <div class="wh-body" style="padding-bottom:36px">
+        <div class="wh-process">
+          <div class="wh-step">
+            <div class="wh-step-num">1</div>
+            <h4>Order Received</h4>
+            <p>Customer places order and submits bank transfer payment</p>
+          </div>
+          <div class="wh-step">
+            <div class="wh-step-num">2</div>
+            <h4>Payment Verified</h4>
+            <p>Payment confirmed in account within 1–2 business days</p>
+          </div>
+          <div class="wh-step">
+            <div class="wh-step-num">3</div>
+            <h4>Picked &amp; Packed</h4>
+            <p>Items picked from warehouse and securely packed for shipment</p>
+          </div>
+          <div class="wh-step">
+            <div class="wh-step-num">4</div>
+            <h4>Shipped</h4>
+            <p>Handed to carrier with tracking. Delivery in 5–8 business days</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Inventory Statement -->
+    <div class="wh-card">
+      <div class="wh-card-head">
+        <div class="wh-icon">📋</div>
+        <div>
+          <h2>Inventory &amp; Stock Statement</h2>
+          <p>How we manage and maintain product availability.</p>
+        </div>
+      </div>
+      <div class="wh-body">
+        <div class="wh-row">
+          <div class="wh-row-icon">✅</div>
+          <div>
+            <div class="wh-row-label">In-Stock Items</div>
+            <div class="wh-row-val">Products marked "In Stock" are available in our Doral warehouse and will be fulfilled within 1–3 business days of confirmed payment.</div>
+          </div>
+        </div>
+        <div class="wh-row">
+          <div class="wh-row-icon">⚠️</div>
+          <div>
+            <div class="wh-row-label">Low Stock Items</div>
+            <div class="wh-row-val">Products marked "Low Stock" have limited quantity available. We recommend contacting us to confirm availability before placing a large order.</div>
+          </div>
+        </div>
+        <div class="wh-row">
+          <div class="wh-row-icon">📞</div>
+          <div>
+            <div class="wh-row-label">Bulk &amp; Wholesale Orders</div>
+            <div class="wh-row-val">For orders of 3 or more units of the same product, please contact Angela directly at <strong>305-340-5797</strong> or <strong>Angela@mannaevermore.com</strong> to confirm stock and discuss wholesale pricing.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="wh-note">
+      <div style="font-size:22px;flex-shrink:0">ℹ️</div>
+      <div>All orders are shipped from <strong>6651 NW 107th Court, Doral, FL 33178</strong>. If you require specific documentation regarding our fulfillment location or business registration for supplier verification purposes, please contact us at <strong>Angela@mannaevermore.com</strong> and we will respond promptly.</div>
+    </div>
+
+  </div>
+</section>
+
+<footer class="site-footer"><div class="container"><div class="footer-grid">
+  <div>
+    <a href="index.html" class="logo footer-logo"><div class="logo-mark">🏪</div><div><div class="logo-name">MANNA EVERMORE LLC</div><div class="logo-sub">Premium Supplies</div></div></a>
+    <p class="footer-about">Quality food service and school supplies. Serving Doral, FL and beyond.</p>
+  </div>
+  <div class="footer-col"><h4>Useful Links</h4><div class="footer-links">
+    <a href="index.html" class="footer-link">Home</a>
+    <a href="food-service.html" class="footer-link">Food Service</a>
+    <a href="school-supplies.html" class="footer-link">School Supplies</a>
+    <a href="about.html" class="footer-link">About Us</a>
+    <a href="contact.html" class="footer-link">Contact</a>
+    <a href="payment.html" class="footer-link">Payment Info</a>
+    <a href="shipping-policy.html" class="footer-link">Shipping Policy</a>
+    <a href="warehouse.html" class="footer-link">Warehouse &amp; Fulfillment</a>
+    <a href="refund-policy.html" class="footer-link">Return &amp; Refund Policy</a>
+    <a href="privacy-policy.html" class="footer-link">Privacy Policy</a>
+  </div></div>
+  <div class="footer-col"><h4>Contact Us</h4>
+    <div class="fc-row"><div class="fc-ico">📍</div><div>6651 Northwest 107th Court<br>Doral, Florida 33178</div></div>
+    <div class="fc-row"><div class="fc-ico">📞</div><div>305-340-5797</div></div>
+    <div class="fc-row"><div class="fc-ico">✉️</div><div>Angela@mannaevermore.com</div></div>
+  </div>
+</div></div>
+<div class="footer-bottom"><div class="container">
+  © 2026 MANNA EVERMORE LLC. All rights reserved. &nbsp;·&nbsp;
+  <a href="privacy-policy.html">Privacy Policy</a> &nbsp;·&nbsp;
+  <a href="refund-policy.html">Return &amp; Refund Policy</a> &nbsp;·&nbsp;
+  <a href="shipping-policy.html">Shipping Policy</a>
+</div></div></footer>
+
+<div class="cart-overlay" id="cartOverlay"></div>
+<div class="cart-sidebar" id="cartSidebar">
+  <div class="cart-head"><h3>🛒 Your Cart</h3><button class="cart-x" id="cartCloseBtn">×</button></div>
+  <div class="cart-body" id="cartBody"><div class="cart-empty"><div>🛒</div><p>Your cart is empty.</p></div></div>
+  <div class="cart-foot" id="cartFoot" style="display:none">
+    <div class="cart-total-row"><span>Total</span><span id="cartTotal">$0.00</span></div>
+    <button class="cart-checkout" id="cartCheckoutBtn">Proceed to Checkout →</button>
+  </div>
+</div>
+<script src="products.js"></script><script src="script.js"></script>
+</body></html>
